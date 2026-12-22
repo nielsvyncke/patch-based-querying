@@ -1,7 +1,5 @@
 # Patch-based Querying for Electron Microscopy Data
 
-(this work is currently in submission)
-
 A patch-based similarity search system for identifying structures of interest in electron microscopy images using autoencoder embeddings.
 
 **Website:** [gaim.ugent.be/software/patch-based-querying](https://gaim.ugent.be/software/patch-based-querying)
@@ -276,9 +274,15 @@ If you use this code in your research, please cite:
 
 ```bibtex
 @article{patch_based_querying,
-  title={Patch-based Querying Identifies Structures of Interest in Electron Microscopy Data},
-  author={Vyncke, Niels and Nadisic, Nicolas and Saeys, Yvan and Pižurica, Aleksandra},
-  year={2025}
+  title = {Patch-based querying identifies structures of interest in electron microscopy},
+    journal = {Computers in Biology and Medicine},
+    volume = {216},
+    pages = {111978},
+    year = {2026},
+    issn = {0010-4825},
+    doi = {https://doi.org/10.1016/j.compbiomed.2026.111978},
+    url = {https://www.sciencedirect.com/science/article/pii/S0010482526005445},
+    author = {Niels Vyncke and Nicolas Nadisic and Yvan Saeys and Aleksandra Pižurica},
 }
 ```
 
